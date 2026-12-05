@@ -1,16 +1,25 @@
-## Hi there 👋
+# بوده المكسيكي (BODA EL MEXICANO)
 
-<!--
-**dshdljfs-prog/dshdljfs-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+مطوّر تطبيقات أندرويد وصانع محتوى مصري، وصاحب متجر بوده المكسيكي. بيعمل تطبيقات ومواقع، ومونتاج وموشن جرافيك ولوجوهات.
 
-Here are some ideas to get you started:
+**BODA EL MEXICANO** — Android app developer and content creator from Egypt. Apps, websites, video editing, motion graphics and logos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## إيه اللي بيعمله بوده المكسيكي؟
+
+- تصميم وتطوير تطبيقات أندرويد
+- تصميم مواقع ومتاجر إلكترونية
+- مونتاج فيديو وموشن جرافيك
+- تصميم لوجوهات وهوية بصرية
+
+## مشاريعه
+
+- **متجر بوده المكسيكي (MEXICAN STORE)**: المتجر الرسمي اللي فيه تطبيقات وألعاب وأدوات وروابط تحميل مباشرة — [الموقع](https://dshdljfs-prog.github.io/-/)
+- **BODA CHAT**: تطبيق شات على أندرويد.
+- **MEXICAN STUDIO**: تطبيق عربي لبناء تطبيقات أندرويد.
+
+## تابع بوده المكسيكي وتواصل معاه
+
+- تيك توك: https://www.tiktok.com/@b__o__d__a__04
+- قناة واتساب: https://whatsapp.com/channel/0029Vb7xTVb3AzNPUC4TiU2k
+- الموقع: https://dshdljfs-prog.github.io/-/
+- عن بوده المكسيكي: https://dshdljfs-prog.github.io/-/about.html
