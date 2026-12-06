@@ -19,7 +19,7 @@
 
 ## تابع بوده المكسيكي وتواصل معاه
 
-- تيك توك: https://www.tiktok.com/@b_o_d_a_04
+- تيك توك: https://www.tiktok.com/@b__o__d__a__04
 - قناة واتساب: https://whatsapp.com/channel/0029Vb7xTVb3AzNPUC4TiU2k
 - الموقع: https://dshdljfs-prog.github.io/-/
 - عن بوده المكسيكي: https://dshdljfs-prog.github.io/-/about.html
